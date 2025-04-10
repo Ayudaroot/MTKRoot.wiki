@@ -6,7 +6,7 @@
 
 ## 🔗 Quick Links  
 - [📥 Download Latest Release](https://github.com/Ayudaroot/MTKRoot/releases)  
-- [📚 Getting Started](#getting-started)  
+- [📚 Getting Started](#Getting‐Started)  
 - [⚠️ Troubleshooting](#troubleshooting)  
 - [🧑💻 Developer Docs](#for-developers)  
 
