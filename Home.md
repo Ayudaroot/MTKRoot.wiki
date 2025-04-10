@@ -1,6 +1,6 @@
 # 🛠️ MTKRoot V3 - Official Wiki  
 
-![MTKRoot Logo](https://via.placeholder.com/150x50?text=MTKRoot+V3)  
+![MTKRoot Logo](https://www.ayudaroot.com/wp-content/uploads/2025/04/logo.png)  
 
 **The ultimate one-click rooting tool for Mediatek devices** (with experimental non-MTK support).  
 
