@@ -6,9 +6,9 @@
 
 ## 🔗 Quick Links  
 - [📥 Download Latest Release](https://github.com/Ayudaroot/MTKRoot/releases)  
-- [📚 Getting Started](#Getting‐Started)  
-- [⚠️ Troubleshooting](#troubleshooting)  
-- [🧑💻 Developer Docs](#for-developers)  
+- [📚 Getting Started](https://github.com/Ayudaroot/MTKRoot/wiki/Getting%E2%80%90Started)  
+- [⚠️ Troubleshooting](https://github.com/Ayudaroot/MTKRoot/wiki/Troubleshooting)  
+- [🧑💻 Developer Docs](https://github.com/Ayudaroot/MTKRoot/wiki/For%E2%80%90Developers)  
 
 [![GPLv3 License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  
 [![GitHub Stars](https://img.shields.io/github/stars/Ayudaroot/MTKRoot?style=social)](https://github.com/Ayudaroot/MTKRoot/stargazers)  
