@@ -11,5 +11,5 @@ MTKRoot_V3/
 ├───bin/           # Core binaries (DO NOT MODIFY)  
 ├───DATA/          # Drivers/APKs (download separately)  
 ├───help/          # Local help documents  
-├───logs/          # Debug logs (auto-generated)  
+├───logos/          # Debug logs (auto-generated)  
 └───MTKRoot.exe    # Main executable  
